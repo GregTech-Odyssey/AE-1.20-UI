@@ -4,7 +4,9 @@
 
 本分支以 [`master-1.20.1`](https://github.com/GregTech-Odyssey/AE-1.20-UI/tree/master-1.20.1) 为底包，针对 **Minecraft 1.20.1 + GregTech Odyssey ** 的模组环境补齐界面，提供亮色 `LightMode` 与暗色 `DarkMode` 两个版本。
 
-当前适配版本：**GTO 0.6.0-dev28**。改动与核对范围见 [dev28 适配说明](docs/zh-CN/GTO-dev28.md)。
+当前适配版本：**GTO 0.6.0-dev34**。历史 `dev28` 改动与核对范围见 [dev28 适配说明](docs/zh-CN/GTO-dev28.md)。
+
+`0.6.0-dev34` 修订全面适配已合入的 AE2 / ExtendedAE / GTOLib / GTOCore 1.21.1 新版界面（色板、升级栏底板、AE2WTLib 15.3.3 按钮底板、ExtendedAE 图标表、GTOCore 配方信息与统计图标、提示条与 EMI 配方暗色背景），并移除已由模组本体提供的 AE2 / ExtendedAE / AE2WTLib / AE2-Import-Export-Card 冗余资源（`LightMode` 本体界面直接复用模组内置的 1.21.1 亮色 UI，`DarkMode` 保留完整暗色 UI）。
 
 `ui4` 修订同步最新 AE2 GTO 的终端设置行距，以及设施管理终端的工作状态、CPU 任务数量和 IO 无过滤图标，保留暗、亮主题配色。
 

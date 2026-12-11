@@ -45,9 +45,9 @@
     - 应用资源包后，即可体验 AE 风格的 UI 界面
 
 ## 适配的模组
-当前覆盖 70 余个模组命名空间（`LightMode/assets/` 75 个、`DarkMode/assets/` 76 个，均含 `minecraft`），主要包括：
+当前覆盖 70 余个模组命名空间（`LightMode/assets/` 70 个、`DarkMode/assets/` 73 个，均含 `minecraft`），主要包括：
 
-- **AE2 及其扩展**：Applied Energistics 2、Advanced AE、ExtendedAE、Expanded AE、ExtendedAE Plus、MEGA Cells、AE2WTLib、AE2 Things、AE2 Additions、AE2 Network Analyser、AppFlux、AppMek、AppliedE、ME Requester 等
+- **AE2 及其扩展**：Applied Energistics 2、ExtendedAE（亮色 1.21.1 本体界面已由模组内置，亮色包仅保留第三方附属，暗色包提供完整暗色界面）、Advanced AE、Expanded AE、ExtendedAE Plus、MEGA Cells、AE2 Things、AE2 Additions、AE2 Network Analyser、AppFlux、AppMek、AppliedE、ME Requester 等
 - **存储**：Sophisticated Storage / Sophisticated Core / Sophisticated Backpacks、Functional Storage
 - **科技与魔法**：GregTech Modern、GTOCore、Botania、MythicBotany、ArsEng（Ars Énergistique）
 - **工具与界面**：JEI、EMI、FTB Quests、Building Gadgets 2、LaserIO、Pipez、Modular Routers、Chisel Reborn、Apotheosis、Curios、Crafting Tweaks、Travel Anchors、Touhou Little Maid 等

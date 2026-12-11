@@ -1,4 +1,4 @@
-AE-Light-UI Multi-module — GTO 0.6.0-dev28 适配版
+AE-Light-UI Multi-module — GTO 0.6.0-dev34 适配版
 
 原作者：LeeQianXi（https://github.com/LeeQianXi）
 原作：AE-Light-UI Multi-module v0.5.6.0（文件 AE-Light-UI-GTO-v0.5.6.0.zip）
@@ -70,5 +70,9 @@ dev28 ui4 修订（2026-11-17）：
 - 同步 AE2 GTO 最新终端设置行距与搜索选项位置。
 - 同步工作状态、CPU 任务数量及 IO 无过滤的九个图标单元，保留主题配色、像素轮廓和透明度。
   图标来源：GregTech-Odyssey/Applied-Energistics-2-gto，提交 15c162d87，沿用 AE2 的 LGPLv3 许可。
+
+0.6.0-dev34 修订（2026-12-11）：
+- 适配已合入的 AE2 / ExtendedAE / GTOLib / GTOCore 1.21.1 新版界面，同步更新第三方 AE 附属屏幕 JSON 的 20×20 新版 TabButton 坐标。
+- 移除已由 AE2 / ExtendedAE / GTOCore 模组本体提供 1.21.1 亮色版本的全部非 GUI 资源与本体 GUI 贴图 / 屏幕 JSON（包含 ae2wtlib 与 ae2insertexportcard）；亮色包不再覆盖这些模组内置的 1.21.1 亮色 UI，仅保留第三方 AE 附属与非 AE 模组的亮色适配。
 
 除上述修改及来源另述的资源外，其余内容为原作者作品。

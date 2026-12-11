@@ -45,9 +45,9 @@ We have added AE-style UIs for a large number of mods, available in both light a
     - After applying the resource pack, you can experience the AE-style UI interface
 
 ## Adapted Mods
-More than 70 mod namespaces are covered (`LightMode/assets/` has 75 entries and `DarkMode/assets/` 76, `minecraft` included), mainly:
+More than 70 mod namespaces are covered (`LightMode/assets/` has 70 entries and `DarkMode/assets/` 73, `minecraft` included), mainly:
 
-- **AE2 and its addons**: Applied Energistics 2, Advanced AE, ExtendedAE, Expanded AE, ExtendedAE Plus, MEGA Cells, AE2WTLib, AE2 Things, AE2 Additions, AE2 Network Analyser, AppFlux, AppMek, AppliedE, ME Requester, etc.
+- **AE2 and its addons**: Applied Energistics 2 & ExtendedAE (light 1.21.1 core UI is now built into the mods; `LightMode` covers third-party addons while `DarkMode` provides the full dark UI), Advanced AE, Expanded AE, ExtendedAE Plus, MEGA Cells, AE2 Things, AE2 Additions, AE2 Network Analyser, AppFlux, AppMek, AppliedE, ME Requester, etc.
 - **Storage**: Sophisticated Storage / Sophisticated Core / Sophisticated Backpacks, Functional Storage
 - **Tech and magic**: GregTech Modern, GTOCore, Botania, MythicBotany, ArsEng (Ars Énergistique)
 - **Tools and UI**: JEI, EMI, FTB Quests, Building Gadgets 2, LaserIO, Pipez, Modular Routers, Chisel Reborn, Apotheosis, Curios, Crafting Tweaks, Travel Anchors, Touhou Little Maid, etc.
