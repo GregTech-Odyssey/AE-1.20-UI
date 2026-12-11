@@ -57,27 +57,27 @@
   },
   "widgets": {
     "modeTabButton0": {
-      "left": 175,
-      "bottom": 172,
-      "width": 20,
-      "height": 20
+      "left": 173,
+      "bottom": 171,
+      "width": 22,
+      "height": 22
     },
     "modeTabButton1": {
-      "left": 175,
-      "bottom": 152,
-      "width": 20,
-      "height": 20
+      "left": 173,
+      "bottom": 150,
+      "width": 22,
+      "height": 22
     },
     "modeTabButton2": {
-      "left": 175,
-      "bottom": 132,
-      "width": 20,
-      "height": 20
+      "left": 173,
+      "bottom": 129,
+      "width": 22,
+      "height": 22
     },
     "modeTabButton3": {
-      "left": 175,
-      "bottom": 112,
-      "width": 20,
+      "left": 173,
+      "bottom": 108,
+      "width": 22,
       "height": 22
     },
     "modePanel0": {
@@ -105,12 +105,12 @@
       "bottom": 164
     },
     "clearCraftingGrid": {
-      "left": 13,
-      "bottom": 156
+      "left": 145,
+      "bottom": 158
     },
     "clearToPlayerInv": {
-      "left": 13,
-      "bottom": 120
+      "left": 155,
+      "bottom": 158
     }
   }
 }
