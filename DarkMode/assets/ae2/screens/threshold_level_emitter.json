@@ -9,16 +9,6 @@
     "CONFIG": {
       "left": 137,
       "top": 47
-    },
-    "PLAYER_INVENTORY": {
-      "left": 8,
-      "bottom": 82,
-      "grid": "BREAK_AFTER_9COLS"
-    },
-    "PLAYER_HOTBAR": {
-      "left": 8,
-      "bottom": 24,
-      "grid": "HORIZONTAL"
     }
   },
   "text": {
