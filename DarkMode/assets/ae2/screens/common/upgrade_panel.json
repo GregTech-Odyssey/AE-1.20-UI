@@ -1,0 +1,10 @@
+{
+  "$schema": "../schema.json",
+  "palette": {
+    "UPGRADES_OUTER_BORDER": "#0a090e",
+    "UPGRADES_BODY": "#42434b",
+    "UPGRADES_SHADOW": "#1d2029",
+    "UPGRADES_SLOT_TOP": "#242631",
+    "UPGRADES_SLOT_BG": "#2d2f3c"
+  }
+}
