@@ -1,0 +1,29 @@
+{
+  "$schema": "schema.json",
+  "includes": ["common/palette.json", "common/player_inventory.json"],
+  "palette": {
+    "DEFAULT_TEXT_COLOR": "#f2f2f2"
+  },
+  "background": {
+    "texture": "guis/skychest.png",
+    "srcRect": [0, 0, 176, 187]
+  },
+  "slots": {
+    "STORAGE": {
+      "left": 8,
+      "top": 18,
+      "grid": "BREAK_AFTER_9COLS"
+    }
+  },
+  "text": {
+    "dialog_title": {
+      "text": {
+        "translate": "gui.ae2.SkyChest"
+      },
+      "position": {
+        "left": 8,
+        "top": 6
+      }
+    }
+  }
+}
