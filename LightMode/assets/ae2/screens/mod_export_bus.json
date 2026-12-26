@@ -1,6 +1,9 @@
 {
   "$schema": "schema.json",
-  "includes": ["mod_storage_bus.json", "common/switch_toolbox.json"],
+  "includes": [
+    "mod_storage_bus.json",
+    "common/toolbox.json"
+  ],
   "text": {
     "dialog_title": {
       "text": {
@@ -10,6 +13,21 @@
         "left": 8,
         "top": 6
       }
+    }
+  },
+  "slots": {
+    "TOOLBOX": {
+      "bottom": 60,
+      "right": 1,
+      "grid": "BREAK_AFTER_3COLS"
+    }
+  },
+  "widgets": {
+    "toolbox": {
+      "right": 2,
+      "bottom": 66,
+      "width": 59,
+      "height": 66
     }
   }
 }
