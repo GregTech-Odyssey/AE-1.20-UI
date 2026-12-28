@@ -1,20 +1,13 @@
 #!/bin/bash
+set -euo pipefail
+source "$(dirname -- "$0")/paths.sh"
 
-grep -v '^[[:space:]]*#' source.txt | while IFS= read -r line; do
-    if [ -f "$line" ]; then
-      echo "Deal File: $line"
-      if [ ! -e "$line" ]; then
-        rm -i "${line}.back"
-      fi
-      cp "$line" "${line}.back"
-    elif [ -d "$line" ]; then
-      echo "Deal Folder: $line"
-      if [ ! -e "$line" ]; then
-        rm -r ".${line}.back"
-      fi
-      cp -r "$line" ".${line}.back"
-    else
-      echo "Path is invalid: $line"
-      continue
+for backup in "${backups[@]}"; do
+    if [[ -e $backup || -L $backup ]]; then
+        echo "Backup already exists: $backup" >&2
+        exit 1
     fi
+done
+for i in "${!paths[@]}"; do
+    cp -a -- "${paths[i]}" "${backups[i]}"
 done

@@ -17,7 +17,7 @@
   },
   "slots": {
     "TOOLBOX": {
-      "bottom": 60,
+      "bottom": 54,
       "right": 1,
       "grid": "BREAK_AFTER_3COLS"
     }
@@ -25,7 +25,7 @@
   "widgets": {
     "toolbox": {
       "right": 2,
-      "bottom": 66,
+      "bottom": 60,
       "width": 59,
       "height": 66
     }
