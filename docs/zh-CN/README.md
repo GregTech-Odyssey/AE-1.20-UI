@@ -38,7 +38,7 @@
     git switch gto            # GTO 适配版；基础包使用 master-1.20.1
     cd scripts && bash pack.sh  # 产物为仓库根目录 pack/ 下的 LightMode.zip 与 DarkMode.zip
     ```
-    > `pack.sh` 依赖 `zip` 命令（Linux / macOS 自带；Windows 上可用 7-Zip 等工具手动压缩 `LightMode/` 与 `DarkMode/` 目录）。
+    > `pack.sh` 使用 `zip` 打包，使用 `unzip` 校验。Windows 上也可用 7-Zip 手动压缩两个主题目录中的内容。
 2. **安装步骤**
     - 将下载或打包出的 zip（或 `LightMode/`、`DarkMode/` 文件夹）放入 Minecraft 的`resourcepacks`目录中
     - 启动 Minecraft，在「选项 → 资源包」界面中，将本材质包移动到资源包列表的最上方

@@ -38,7 +38,7 @@ We have added AE-style UIs for a large number of mods, available in both light a
     git switch gto            # GTO-adapted build; use master-1.20.1 for the base pack
     cd scripts && bash pack.sh  # produces LightMode.zip and DarkMode.zip under pack/ at the repo root
     ```
-    > `pack.sh` requires the `zip` command (available on Linux / macOS; on Windows, zip the `LightMode/` and `DarkMode/` folders with 7-Zip or similar).
+    > `pack.sh` uses `zip` to build both archives and `unzip` to verify them. On Windows, you can also use 7-Zip to archive the contents of each theme directory.
 2. **Installation Steps**
     - Place the downloaded or packaged zip (or the `LightMode/` and `DarkMode/` folders) into the `resourcepacks` directory of Minecraft
     - Launch Minecraft, in the "Options → Resource Packs" interface, move this resource pack to the top of the resource pack list
